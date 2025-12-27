@@ -42,6 +42,7 @@ git push -u origin main
 ## Step 3: Update README with Your Information
 
 After pushing, update these placeholders in the README:
+
 - Replace `yourusername` with your actual GitHub username
 - Add your LinkedIn profile URL
 - Replace placeholder screenshots with actual ones
@@ -49,11 +50,13 @@ After pushing, update these placeholders in the README:
 ## Step 4: Verify on GitHub
 
 Visit your repository at:
+
 ```
 https://github.com/YOUR_USERNAME/multi-db-mern
 ```
 
 You should see:
+
 - ✅ Enhanced README with badges
 - ✅ All project files
 - ✅ LICENSE file
@@ -62,7 +65,9 @@ You should see:
 ## Troubleshooting
 
 ### Authentication Error
+
 If you get an authentication error:
+
 ```bash
 # Use Personal Access Token (PAT) instead of password
 # Generate PAT at: https://github.com/settings/tokens
@@ -72,7 +77,9 @@ git remote set-url origin git@github.com:YOUR_USERNAME/multi-db-mern.git
 ```
 
 ### Already Exists Error
+
 If the repository already exists:
+
 ```bash
 # Force push (careful! This overwrites remote)
 git push -f origin main
@@ -83,6 +90,7 @@ git push -f origin main
 After pushing to GitHub:
 
 1. **Add Topics** - Go to repository settings and add topics:
+
    - `mern-stack`
    - `mongodb`
    - `react`
